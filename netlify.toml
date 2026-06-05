@@ -1,0 +1,22 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# SPA fallback — every route serves index.html.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# AudioWorklet + the big soundfont want to be cached hard and served with the
+# right headers. (COOP/COEP not required by spessasynth, so we keep it simple.)
+[[headers]]
+  for = "/GeneralUser-GS.sf2"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/spessasynth_processor.min.js"
+  [headers.values]
+    Content-Type = "text/javascript"
+    Cache-Control = "public, max-age=31536000, immutable"

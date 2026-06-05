@@ -1,0 +1,28 @@
+{
+  "name": "tabsplayer-web",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "login": "netlify login",
+    "deploy": "netlify deploy --build --prod"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "spessasynth_core": "^4.3.7",
+    "spessasynth_lib": "^4.3.6",
+    "zustand": "^4.5.5"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "netlify-cli": "^26.1.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}

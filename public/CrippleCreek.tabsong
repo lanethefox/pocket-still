@@ -1,0 +1,5281 @@
+{
+  "format": "tabsong",
+  "version": 1,
+  "title": "Cripple Creek",
+  "artist": "Traditional · old-time",
+  "credit": "Clawhammer arrangement · Open G (gDGBD)",
+  "note": "Classic old-time banjo tune in G. Melody, full clawhammer (5th-string drone), and chord backup.",
+  "instrument": "banjo",
+  "tuning": {
+    "name": "Open G (gDGBD)",
+    "strings": [
+      {
+        "n": 1,
+        "note": "D4",
+        "midi": 62
+      },
+      {
+        "n": 2,
+        "note": "B3",
+        "midi": 59
+      },
+      {
+        "n": 3,
+        "note": "G3",
+        "midi": 55
+      },
+      {
+        "n": 4,
+        "note": "D3",
+        "midi": 50
+      },
+      {
+        "n": 5,
+        "note": "G4",
+        "midi": 67
+      }
+    ]
+  },
+  "timeSignature": [
+    4,
+    4
+  ],
+  "tempo": 120,
+  "swing": 0,
+  "durationUnit": "eighth",
+  "events": [
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 2,
+          "fret": 0,
+          "midi": 59
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 2,
+          "fret": 0,
+          "midi": 59
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 3,
+          "fret": 2,
+          "midi": 57
+        }
+      ],
+      "tech": "Sl"
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 3,
+          "fret": 0,
+          "midi": 55
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 4,
+          "fret": 2,
+          "midi": 52
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 3,
+          "fret": 0,
+          "midi": 55
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 3,
+          "fret": 0,
+          "midi": 55
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 4,
+          "fret": 0,
+          "midi": 50
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 2,
+      "notes": [
+        {
+          "str": 3,
+          "fret": 0,
+          "midi": 55
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 2,
+          "fret": 0,
+          "midi": 59
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 2,
+          "fret": 0,
+          "midi": 59
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 3,
+          "fret": 2,
+          "midi": 57
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 3,
+          "fret": 0,
+          "midi": 55
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 4,
+          "fret": 2,
+          "midi": 52
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 4,
+          "fret": 0,
+          "midi": 50
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 3,
+          "fret": 0,
+          "midi": 55
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 3,
+          "fret": 0,
+          "midi": 55
+        }
+      ],
+      "tech": "H"
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 2,
+      "notes": [
+        {
+          "str": 3,
+          "fret": 0,
+          "midi": 55
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 2,
+          "fret": 0,
+          "midi": 59
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 2,
+          "fret": 0,
+          "midi": 59
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 3,
+          "fret": 2,
+          "midi": 57
+        }
+      ],
+      "tech": "Sl"
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 3,
+          "fret": 0,
+          "midi": 55
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 4,
+          "fret": 2,
+          "midi": 52
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 3,
+          "fret": 0,
+          "midi": 55
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 3,
+          "fret": 0,
+          "midi": 55
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 4,
+          "fret": 0,
+          "midi": 50
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 2,
+      "notes": [
+        {
+          "str": 3,
+          "fret": 0,
+          "midi": 55
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 2,
+          "fret": 0,
+          "midi": 59
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 2,
+          "fret": 0,
+          "midi": 59
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 3,
+          "fret": 2,
+          "midi": 57
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 3,
+          "fret": 0,
+          "midi": 55
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 4,
+          "fret": 2,
+          "midi": 52
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 4,
+          "fret": 0,
+          "midi": 50
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 3,
+          "fret": 0,
+          "midi": 55
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 3,
+          "fret": 0,
+          "midi": 55
+        }
+      ],
+      "tech": "H"
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 2,
+      "notes": [
+        {
+          "str": 3,
+          "fret": 0,
+          "midi": 55
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 1,
+          "fret": 0,
+          "midi": 62
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 1,
+          "fret": 2,
+          "midi": 64
+        }
+      ],
+      "tech": "H"
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 1,
+          "fret": 0,
+          "midi": 62
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 2,
+          "fret": 0,
+          "midi": 59
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 1,
+          "fret": 0,
+          "midi": 62
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 2,
+          "fret": 0,
+          "midi": 59
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 3,
+          "fret": 0,
+          "midi": 55
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 2,
+          "fret": 0,
+          "midi": 59
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 2,
+      "notes": [
+        {
+          "str": 1,
+          "fret": 0,
+          "midi": 62
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 2,
+          "fret": 1,
+          "midi": 60
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 1,
+          "fret": 2,
+          "midi": 64
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 1,
+          "fret": 0,
+          "midi": 62
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 2,
+          "fret": 1,
+          "midi": 60
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 2,
+          "fret": 0,
+          "midi": 59
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 3,
+          "fret": 0,
+          "midi": 55
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 3,
+          "fret": 2,
+          "midi": 57
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 3,
+          "fret": 0,
+          "midi": 55
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 2,
+      "notes": [
+        {
+          "str": 3,
+          "fret": 0,
+          "midi": 55
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 1,
+          "fret": 0,
+          "midi": 62
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 1,
+          "fret": 2,
+          "midi": 64
+        }
+      ],
+      "tech": "H"
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 1,
+          "fret": 0,
+          "midi": 62
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 2,
+          "fret": 0,
+          "midi": 59
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 1,
+          "fret": 0,
+          "midi": 62
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 2,
+          "fret": 0,
+          "midi": 59
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 3,
+          "fret": 0,
+          "midi": 55
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 2,
+          "fret": 0,
+          "midi": 59
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 2,
+      "notes": [
+        {
+          "str": 1,
+          "fret": 0,
+          "midi": 62
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 2,
+          "fret": 1,
+          "midi": 60
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 1,
+          "fret": 2,
+          "midi": 64
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 1,
+          "fret": 0,
+          "midi": 62
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 2,
+          "fret": 1,
+          "midi": 60
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 2,
+          "fret": 0,
+          "midi": 59
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 3,
+          "fret": 0,
+          "midi": 55
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 3,
+          "fret": 2,
+          "midi": 57
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 3,
+          "fret": 0,
+          "midi": 55
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 2,
+      "notes": [
+        {
+          "str": 3,
+          "fret": 0,
+          "midi": 55
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "notes": [
+        {
+          "str": 5,
+          "fret": 0,
+          "midi": 67
+        }
+      ]
+    }
+  ],
+  "lyrics": [],
+  "parts": [
+    {
+      "name": "Clawhammer",
+      "events": [
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 2,
+              "midi": 57
+            }
+          ],
+          "tech": "Sl"
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 4,
+              "fret": 2,
+              "midi": 52
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 2,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 2,
+              "midi": 57
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 4,
+              "fret": 2,
+              "midi": 52
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ],
+          "tech": "H"
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 2,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 2,
+              "midi": 57
+            }
+          ],
+          "tech": "Sl"
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 4,
+              "fret": 2,
+              "midi": 52
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 2,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 2,
+              "midi": 57
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 4,
+              "fret": 2,
+              "midi": 52
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ],
+          "tech": "H"
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 2,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 2,
+              "midi": 64
+            }
+          ],
+          "tech": "H"
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 2,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 2,
+              "fret": 1,
+              "midi": 60
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 2,
+              "midi": 64
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 2,
+              "fret": 1,
+              "midi": 60
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 2,
+              "midi": 57
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 2,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 2,
+              "midi": 64
+            }
+          ],
+          "tech": "H"
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 2,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 2,
+              "fret": 1,
+              "midi": 60
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 2,
+              "midi": 64
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 2,
+              "fret": 1,
+              "midi": 60
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 2,
+              "midi": 57
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 2,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Melody",
+      "events": [
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 2,
+              "midi": 57
+            }
+          ],
+          "tech": "Sl"
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ]
+        },
+        {
+          "d": 2,
+          "notes": [
+            {
+              "str": 4,
+              "fret": 2,
+              "midi": 52
+            }
+          ]
+        },
+        {
+          "d": 2,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ]
+        },
+        {
+          "d": 2,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ]
+        },
+        {
+          "d": 2,
+          "notes": [
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            }
+          ]
+        },
+        {
+          "d": 4,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 2,
+              "midi": 57
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ]
+        },
+        {
+          "d": 2,
+          "notes": [
+            {
+              "str": 4,
+              "fret": 2,
+              "midi": 52
+            }
+          ]
+        },
+        {
+          "d": 2,
+          "notes": [
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            }
+          ]
+        },
+        {
+          "d": 2,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ]
+        },
+        {
+          "d": 2,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ],
+          "tech": "H"
+        },
+        {
+          "d": 4,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 2,
+              "midi": 64
+            }
+          ],
+          "tech": "H"
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            }
+          ]
+        },
+        {
+          "d": 2,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            }
+          ]
+        },
+        {
+          "d": 2,
+          "notes": [
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            }
+          ]
+        },
+        {
+          "d": 2,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ]
+        },
+        {
+          "d": 2,
+          "notes": [
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            }
+          ]
+        },
+        {
+          "d": 4,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 2,
+              "fret": 1,
+              "midi": 60
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 2,
+              "midi": 64
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 2,
+              "fret": 1,
+              "midi": 60
+            }
+          ]
+        },
+        {
+          "d": 2,
+          "notes": [
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            }
+          ]
+        },
+        {
+          "d": 2,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ]
+        },
+        {
+          "d": 2,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 2,
+              "midi": 57
+            }
+          ]
+        },
+        {
+          "d": 2,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ]
+        },
+        {
+          "d": 4,
+          "notes": [
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Backup",
+      "events": [
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 4,
+              "midi": 66
+            },
+            {
+              "str": 3,
+              "fret": 2,
+              "midi": 57
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 4,
+              "midi": 66
+            },
+            {
+              "str": 3,
+              "fret": 2,
+              "midi": 57
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 4,
+              "midi": 66
+            },
+            {
+              "str": 3,
+              "fret": 2,
+              "midi": 57
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 4,
+              "midi": 66
+            },
+            {
+              "str": 3,
+              "fret": 2,
+              "midi": 57
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 2,
+              "midi": 64
+            },
+            {
+              "str": 2,
+              "fret": 1,
+              "midi": 60
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 2,
+              "midi": 52
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 2,
+              "midi": 64
+            },
+            {
+              "str": 2,
+              "fret": 1,
+              "midi": 60
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 2,
+              "midi": 52
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 2,
+              "midi": 64
+            },
+            {
+              "str": 2,
+              "fret": 1,
+              "midi": 60
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 2,
+              "midi": 52
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 2,
+              "midi": 64
+            },
+            {
+              "str": 2,
+              "fret": 1,
+              "midi": 60
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 2,
+              "midi": 52
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 4,
+              "midi": 66
+            },
+            {
+              "str": 3,
+              "fret": 2,
+              "midi": 57
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 4,
+              "midi": 66
+            },
+            {
+              "str": 3,
+              "fret": 2,
+              "midi": 57
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 4,
+              "midi": 66
+            },
+            {
+              "str": 3,
+              "fret": 2,
+              "midi": 57
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 4,
+              "midi": 66
+            },
+            {
+              "str": 3,
+              "fret": 2,
+              "midi": 57
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 4,
+              "midi": 66
+            },
+            {
+              "str": 3,
+              "fret": 2,
+              "midi": 57
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 4,
+              "midi": 66
+            },
+            {
+              "str": 3,
+              "fret": 2,
+              "midi": 57
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 4,
+              "midi": 66
+            },
+            {
+              "str": 3,
+              "fret": 2,
+              "midi": 57
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 4,
+              "midi": 66
+            },
+            {
+              "str": 3,
+              "fret": 2,
+              "midi": 57
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 0,
+              "midi": 62
+            },
+            {
+              "str": 2,
+              "fret": 0,
+              "midi": 59
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 2,
+              "midi": 64
+            },
+            {
+              "str": 2,
+              "fret": 1,
+              "midi": 60
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 2,
+              "midi": 52
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 2,
+              "midi": 64
+            },
+            {
+              "str": 2,
+              "fret": 1,
+              "midi": 60
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 2,
+              "midi": 52
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 2,
+              "midi": 64
+            },
+            {
+              "str": 2,
+              "fret": 1,
+              "midi": 60
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 2,
+              "midi": 52
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 2,
+              "midi": 64
+            },
+            {
+              "str": 2,
+              "fret": 1,
+              "midi": 60
+            },
+            {
+              "str": 3,
+              "fret": 0,
+              "midi": 55
+            },
+            {
+              "str": 4,
+              "fret": 2,
+              "midi": 52
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 4,
+              "midi": 66
+            },
+            {
+              "str": 3,
+              "fret": 2,
+              "midi": 57
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 4,
+              "midi": 66
+            },
+            {
+              "str": 3,
+              "fret": 2,
+              "midi": 57
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 4,
+              "midi": 66
+            },
+            {
+              "str": 3,
+              "fret": 2,
+              "midi": 57
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 1,
+              "fret": 4,
+              "midi": 66
+            },
+            {
+              "str": 3,
+              "fret": 2,
+              "midi": 57
+            },
+            {
+              "str": 4,
+              "fret": 0,
+              "midi": 50
+            },
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        },
+        {
+          "d": 1,
+          "notes": [
+            {
+              "str": 5,
+              "fret": 0,
+              "midi": 67
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

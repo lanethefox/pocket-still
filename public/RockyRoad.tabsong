@@ -1,0 +1,5179 @@
+{
+ "format": "tabsong",
+ "version": 2,
+ "title": "Rocky Road to Dublin",
+ "artist": "Traditional (slip jig)",
+ "credit": "Melody, clawhammer & backup \u00b7 A dorian, 9/8",
+ "note": "Open G tuning. Trad lyrics (public domain).",
+ "instrument": "banjo",
+ "tuning": {
+  "name": "Open G (gDGBD)",
+  "strings": [
+   {
+    "n": 1,
+    "note": "D4",
+    "midi": 62
+   },
+   {
+    "n": 2,
+    "note": "B3",
+    "midi": 59
+   },
+   {
+    "n": 3,
+    "note": "G3",
+    "midi": 55
+   },
+   {
+    "n": 4,
+    "note": "D3",
+    "midi": 50
+   },
+   {
+    "n": 5,
+    "note": "G4",
+    "midi": 67
+   }
+  ]
+ },
+ "timeSignature": [
+  9,
+  8
+ ],
+ "tempo": 120,
+ "swing": 0.0,
+ "durationUnit": "eighth",
+ "events": [
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 2,
+     "midi": 64
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 4,
+     "midi": 66
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 2,
+     "midi": 64
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 0,
+     "midi": 62
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 2,
+     "fret": 0,
+     "midi": 59
+    }
+   ]
+  },
+  {
+   "d": 3,
+   "notes": [
+    {
+     "str": 3,
+     "fret": 2,
+     "midi": 57
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "notes": [
+    {
+     "str": 4,
+     "fret": 2,
+     "midi": 52
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 3,
+     "fret": 2,
+     "midi": 57
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "notes": [
+    {
+     "str": 3,
+     "fret": 2,
+     "midi": 57
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 3,
+     "fret": 2,
+     "midi": 57
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 2,
+     "fret": 0,
+     "midi": 59
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 2,
+     "fret": 1,
+     "midi": 60
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 0,
+     "midi": 62
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 2,
+     "midi": 64
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 4,
+     "midi": 66
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 2,
+     "midi": 64
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 0,
+     "midi": 62
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 2,
+     "fret": 0,
+     "midi": 59
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "notes": [
+    {
+     "str": 3,
+     "fret": 2,
+     "midi": 57
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 2,
+     "fret": 1,
+     "midi": 60
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "notes": [
+    {
+     "str": 2,
+     "fret": 0,
+     "midi": 59
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 3,
+     "fret": 0,
+     "midi": 55
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "notes": [
+    {
+     "str": 3,
+     "fret": 0,
+     "midi": 55
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 3,
+     "fret": 2,
+     "midi": 57
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 2,
+     "fret": 0,
+     "midi": 59
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 2,
+     "fret": 1,
+     "midi": 60
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 0,
+     "midi": 62
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 2,
+     "midi": 64
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 4,
+     "midi": 66
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 2,
+     "midi": 64
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 0,
+     "midi": 62
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 2,
+     "fret": 0,
+     "midi": 59
+    }
+   ]
+  },
+  {
+   "d": 3,
+   "notes": [
+    {
+     "str": 3,
+     "fret": 2,
+     "midi": 57
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "notes": [
+    {
+     "str": 4,
+     "fret": 2,
+     "midi": 52
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 3,
+     "fret": 2,
+     "midi": 57
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "notes": [
+    {
+     "str": 3,
+     "fret": 2,
+     "midi": 57
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 3,
+     "fret": 2,
+     "midi": 57
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 2,
+     "fret": 0,
+     "midi": 59
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 2,
+     "fret": 1,
+     "midi": 60
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 0,
+     "midi": 62
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 2,
+     "midi": 64
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 4,
+     "midi": 66
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 2,
+     "midi": 64
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 0,
+     "midi": 62
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 2,
+     "fret": 0,
+     "midi": 59
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "notes": [
+    {
+     "str": 3,
+     "fret": 2,
+     "midi": 57
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 2,
+     "fret": 1,
+     "midi": 60
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "notes": [
+    {
+     "str": 2,
+     "fret": 0,
+     "midi": 59
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 3,
+     "fret": 0,
+     "midi": 55
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "notes": [
+    {
+     "str": 3,
+     "fret": 0,
+     "midi": 55
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 3,
+     "fret": 2,
+     "midi": 57
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 2,
+     "fret": 0,
+     "midi": 59
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 2,
+     "fret": 1,
+     "midi": 60
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 0,
+     "midi": 62
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 2,
+     "midi": 64
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 7,
+     "midi": 69
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 7,
+     "midi": 69
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 4,
+     "midi": 66
+    }
+   ]
+  },
+  {
+   "d": 3,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 5,
+     "midi": 67
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 2,
+     "midi": 64
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 7,
+     "midi": 69
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 7,
+     "midi": 69
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 4,
+     "midi": 66
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 5,
+     "midi": 67
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 0,
+     "midi": 62
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 2,
+     "midi": 64
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 7,
+     "midi": 69
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 7,
+     "midi": 69
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 4,
+     "midi": 66
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 5,
+     "midi": 67
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 2,
+     "midi": 64
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 0,
+     "midi": 62
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 2,
+     "fret": 0,
+     "midi": 59
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "notes": [
+    {
+     "str": 3,
+     "fret": 0,
+     "midi": 55
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 3,
+     "fret": 2,
+     "midi": 57
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 2,
+     "fret": 0,
+     "midi": 59
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 2,
+     "fret": 1,
+     "midi": 60
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 0,
+     "midi": 62
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 2,
+     "midi": 64
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 7,
+     "midi": 69
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 7,
+     "midi": 69
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 4,
+     "midi": 66
+    }
+   ]
+  },
+  {
+   "d": 3,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 5,
+     "midi": 67
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 2,
+     "midi": 64
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 7,
+     "midi": 69
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 7,
+     "midi": 69
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 3,
+     "fret": 2,
+     "midi": 57
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 2,
+     "fret": 0,
+     "midi": 59
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 2,
+     "fret": 1,
+     "midi": 60
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 0,
+     "midi": 62
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 2,
+     "midi": 64
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 4,
+     "midi": 66
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 5,
+     "midi": 67
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 4,
+     "midi": 66
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 5,
+     "midi": 67
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 7,
+     "midi": 69
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 5,
+     "midi": 67
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 2,
+     "midi": 64
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 0,
+     "midi": 62
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 2,
+     "fret": 0,
+     "midi": 59
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "notes": [
+    {
+     "str": 3,
+     "fret": 0,
+     "midi": 55
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 3,
+     "fret": 2,
+     "midi": 57
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 2,
+     "fret": 0,
+     "midi": 59
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 2,
+     "fret": 1,
+     "midi": 60
+    }
+   ]
+  },
+  {
+   "d": 1,
+   "notes": [
+    {
+     "str": 1,
+     "fret": 0,
+     "midi": 62
+    }
+   ]
+  }
+ ],
+ "lyrics": [
+  {
+   "t": 0,
+   "text": "In the merry month of June from me home I started,"
+  },
+  {
+   "t": 14,
+   "text": "Left the girls of Tuam so sad and broken hearted,"
+  },
+  {
+   "t": 29,
+   "text": "Saluted father dear, kissed me darling mother,"
+  },
+  {
+   "t": 43,
+   "text": "Drank a pint of beer, me grief and tears to smother,"
+  },
+  {
+   "t": 58,
+   "text": "Then off to reap the corn, leave where I was born,"
+  },
+  {
+   "t": 72,
+   "text": "Cut a stout black thorn to banish ghosts and goblins,"
+  },
+  {
+   "t": 86,
+   "text": "Bought a pair of brogues, rattling o'er the bogs,"
+  },
+  {
+   "t": 101,
+   "text": "Frightening all the dogs on the rocky road to Dublin."
+  },
+  {
+   "t": 115,
+   "text": "One, two, three, four, five \u2014 hunt the hare and turn her,"
+  },
+  {
+   "t": 130,
+   "text": "Down the rocky road and all the way to Dublin, whack-fol-lol-de-ra!"
+  }
+ ],
+ "parts": [
+  {
+   "name": "Melody",
+   "events": [
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 4,
+       "midi": 66
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      }
+     ]
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      }
+     ]
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 4,
+       "fret": 2,
+       "midi": 52
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      }
+     ]
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 4,
+       "midi": 66
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      }
+     ]
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      }
+     ]
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      }
+     ]
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 0,
+       "midi": 55
+      }
+     ]
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 0,
+       "midi": 55
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 4,
+       "midi": 66
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      }
+     ]
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      }
+     ]
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 4,
+       "fret": 2,
+       "midi": 52
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      }
+     ]
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 4,
+       "midi": 66
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      }
+     ]
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      }
+     ]
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      }
+     ]
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 0,
+       "midi": 55
+      }
+     ]
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 0,
+       "midi": 55
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      }
+     ]
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 7,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 7,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 4,
+       "midi": 66
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 5,
+       "midi": 67
+      }
+     ]
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 7,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 7,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 4,
+       "midi": 66
+      }
+     ]
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 5,
+       "midi": 67
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      }
+     ]
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 7,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 7,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 4,
+       "midi": 66
+      }
+     ]
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 5,
+       "midi": 67
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      }
+     ]
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      }
+     ]
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 0,
+       "midi": 55
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      }
+     ]
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 7,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 7,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 4,
+       "midi": 66
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 5,
+       "midi": 67
+      }
+     ]
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 7,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 7,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 4,
+       "midi": 66
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 5,
+       "midi": 67
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 4,
+       "midi": 66
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 5,
+       "midi": 67
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 7,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 5,
+       "midi": 67
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      }
+     ]
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      }
+     ]
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 0,
+       "midi": 55
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      }
+     ]
+    }
+   ],
+   "lyrics": [
+    {
+     "t": 0,
+     "text": "In the merry month of June from me home I started,"
+    },
+    {
+     "t": 14,
+     "text": "Left the girls of Tuam so sad and broken hearted,"
+    },
+    {
+     "t": 29,
+     "text": "Saluted father dear, kissed me darling mother,"
+    },
+    {
+     "t": 43,
+     "text": "Drank a pint of beer, me grief and tears to smother,"
+    },
+    {
+     "t": 58,
+     "text": "Then off to reap the corn, leave where I was born,"
+    },
+    {
+     "t": 72,
+     "text": "Cut a stout black thorn to banish ghosts and goblins,"
+    },
+    {
+     "t": 86,
+     "text": "Bought a pair of brogues, rattling o'er the bogs,"
+    },
+    {
+     "t": 101,
+     "text": "Frightening all the dogs on the rocky road to Dublin."
+    },
+    {
+     "t": 115,
+     "text": "One, two, three, four, five \u2014 hunt the hare and turn her,"
+    },
+    {
+     "t": 130,
+     "text": "Down the rocky road and all the way to Dublin, whack-fol-lol-de-ra!"
+    }
+   ]
+  },
+  {
+   "name": "Clawhammer",
+   "events": [
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 4,
+       "midi": 66
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 4,
+       "fret": 2,
+       "midi": 52
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 4,
+       "midi": 66
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 0,
+       "midi": 55
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 0,
+       "midi": 55
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 4,
+       "midi": 66
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 4,
+       "fret": 2,
+       "midi": 52
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 4,
+       "midi": 66
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 0,
+       "midi": 55
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 0,
+       "midi": 55
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 7,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 7,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 4,
+       "midi": 66
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 5,
+       "midi": 67
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 7,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 7,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 4,
+       "midi": 66
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 5,
+       "midi": 67
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 7,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 7,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 4,
+       "midi": 66
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 5,
+       "midi": 67
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 0,
+       "midi": 55
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 7,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 7,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 4,
+       "midi": 66
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 2,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 5,
+       "midi": 67
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 7,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 7,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 4,
+       "midi": 66
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 4,
+       "midi": 66
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 5,
+       "midi": 67
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 5,
+       "midi": 67
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 0,
+       "midi": 55
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "notes": [
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ],
+     "tech": "T"
+    }
+   ],
+   "lyrics": [
+    {
+     "t": 0,
+     "text": "In the merry month of June from me home I started,"
+    },
+    {
+     "t": 14,
+     "text": "Left the girls of Tuam so sad and broken hearted,"
+    },
+    {
+     "t": 29,
+     "text": "Saluted father dear, kissed me darling mother,"
+    },
+    {
+     "t": 43,
+     "text": "Drank a pint of beer, me grief and tears to smother,"
+    },
+    {
+     "t": 58,
+     "text": "Then off to reap the corn, leave where I was born,"
+    },
+    {
+     "t": 72,
+     "text": "Cut a stout black thorn to banish ghosts and goblins,"
+    },
+    {
+     "t": 86,
+     "text": "Bought a pair of brogues, rattling o'er the bogs,"
+    },
+    {
+     "t": 101,
+     "text": "Frightening all the dogs on the rocky road to Dublin."
+    },
+    {
+     "t": 115,
+     "text": "One, two, three, four, five \u2014 hunt the hare and turn her,"
+    },
+    {
+     "t": 130,
+     "text": "Down the rocky road and all the way to Dublin, whack-fol-lol-de-ra!"
+    }
+   ]
+  },
+  {
+   "name": "Backup",
+   "events": [
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      },
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      },
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      },
+      {
+       "str": 4,
+       "fret": 2,
+       "midi": 52
+      },
+      {
+       "str": 5,
+       "fret": 2,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      },
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      },
+      {
+       "str": 3,
+       "fret": 0,
+       "midi": 55
+      },
+      {
+       "str": 4,
+       "fret": 0,
+       "midi": 50
+      },
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      },
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      },
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      },
+      {
+       "str": 4,
+       "fret": 2,
+       "midi": 52
+      },
+      {
+       "str": 5,
+       "fret": 2,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      },
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      },
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      },
+      {
+       "str": 4,
+       "fret": 2,
+       "midi": 52
+      },
+      {
+       "str": 5,
+       "fret": 2,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      },
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      },
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      },
+      {
+       "str": 4,
+       "fret": 2,
+       "midi": 52
+      },
+      {
+       "str": 5,
+       "fret": 2,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      },
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      },
+      {
+       "str": 3,
+       "fret": 0,
+       "midi": 55
+      },
+      {
+       "str": 4,
+       "fret": 0,
+       "midi": 50
+      },
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      },
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      },
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      },
+      {
+       "str": 4,
+       "fret": 2,
+       "midi": 52
+      },
+      {
+       "str": 5,
+       "fret": 2,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      },
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      },
+      {
+       "str": 3,
+       "fret": 0,
+       "midi": 55
+      },
+      {
+       "str": 4,
+       "fret": 0,
+       "midi": 50
+      },
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      },
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      },
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      },
+      {
+       "str": 4,
+       "fret": 2,
+       "midi": 52
+      },
+      {
+       "str": 5,
+       "fret": 2,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      },
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      },
+      {
+       "str": 3,
+       "fret": 0,
+       "midi": 55
+      },
+      {
+       "str": 4,
+       "fret": 0,
+       "midi": 50
+      },
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      },
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      },
+      {
+       "str": 3,
+       "fret": 0,
+       "midi": 55
+      },
+      {
+       "str": 4,
+       "fret": 0,
+       "midi": 50
+      },
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      },
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      },
+      {
+       "str": 3,
+       "fret": 0,
+       "midi": 55
+      },
+      {
+       "str": 4,
+       "fret": 0,
+       "midi": 50
+      },
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      },
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      },
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      },
+      {
+       "str": 4,
+       "fret": 2,
+       "midi": 52
+      },
+      {
+       "str": 5,
+       "fret": 2,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      },
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      },
+      {
+       "str": 3,
+       "fret": 0,
+       "midi": 55
+      },
+      {
+       "str": 4,
+       "fret": 0,
+       "midi": 50
+      },
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      },
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      },
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      },
+      {
+       "str": 4,
+       "fret": 2,
+       "midi": 52
+      },
+      {
+       "str": 5,
+       "fret": 2,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      },
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      },
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      },
+      {
+       "str": 4,
+       "fret": 2,
+       "midi": 52
+      },
+      {
+       "str": 5,
+       "fret": 2,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      },
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      },
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      },
+      {
+       "str": 4,
+       "fret": 2,
+       "midi": 52
+      },
+      {
+       "str": 5,
+       "fret": 2,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      },
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      },
+      {
+       "str": 3,
+       "fret": 0,
+       "midi": 55
+      },
+      {
+       "str": 4,
+       "fret": 0,
+       "midi": 50
+      },
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      },
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      },
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      },
+      {
+       "str": 4,
+       "fret": 2,
+       "midi": 52
+      },
+      {
+       "str": 5,
+       "fret": 2,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      },
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      },
+      {
+       "str": 3,
+       "fret": 0,
+       "midi": 55
+      },
+      {
+       "str": 4,
+       "fret": 0,
+       "midi": 50
+      },
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      },
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      },
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      },
+      {
+       "str": 4,
+       "fret": 2,
+       "midi": 52
+      },
+      {
+       "str": 5,
+       "fret": 2,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      },
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      },
+      {
+       "str": 3,
+       "fret": 0,
+       "midi": 55
+      },
+      {
+       "str": 4,
+       "fret": 0,
+       "midi": 50
+      },
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      },
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      },
+      {
+       "str": 3,
+       "fret": 0,
+       "midi": 55
+      },
+      {
+       "str": 4,
+       "fret": 0,
+       "midi": 50
+      },
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      },
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      },
+      {
+       "str": 3,
+       "fret": 0,
+       "midi": 55
+      },
+      {
+       "str": 4,
+       "fret": 0,
+       "midi": 50
+      },
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      },
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      },
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      },
+      {
+       "str": 4,
+       "fret": 2,
+       "midi": 52
+      },
+      {
+       "str": 5,
+       "fret": 2,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      },
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      },
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      },
+      {
+       "str": 4,
+       "fret": 2,
+       "midi": 52
+      },
+      {
+       "str": 5,
+       "fret": 2,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      },
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      },
+      {
+       "str": 3,
+       "fret": 0,
+       "midi": 55
+      },
+      {
+       "str": 4,
+       "fret": 0,
+       "midi": 50
+      },
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      },
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      },
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      },
+      {
+       "str": 4,
+       "fret": 2,
+       "midi": 52
+      },
+      {
+       "str": 5,
+       "fret": 2,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      },
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      },
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      },
+      {
+       "str": 4,
+       "fret": 2,
+       "midi": 52
+      },
+      {
+       "str": 5,
+       "fret": 2,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      },
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      },
+      {
+       "str": 3,
+       "fret": 0,
+       "midi": 55
+      },
+      {
+       "str": 4,
+       "fret": 0,
+       "midi": 50
+      },
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      },
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      },
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      },
+      {
+       "str": 4,
+       "fret": 2,
+       "midi": 52
+      },
+      {
+       "str": 5,
+       "fret": 2,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      },
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      },
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      },
+      {
+       "str": 4,
+       "fret": 2,
+       "midi": 52
+      },
+      {
+       "str": 5,
+       "fret": 2,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      },
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      },
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      },
+      {
+       "str": 4,
+       "fret": 2,
+       "midi": 52
+      },
+      {
+       "str": 5,
+       "fret": 2,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      },
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      },
+      {
+       "str": 3,
+       "fret": 0,
+       "midi": 55
+      },
+      {
+       "str": 4,
+       "fret": 0,
+       "midi": 50
+      },
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      },
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      },
+      {
+       "str": 3,
+       "fret": 0,
+       "midi": 55
+      },
+      {
+       "str": 4,
+       "fret": 0,
+       "midi": 50
+      },
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      },
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      },
+      {
+       "str": 3,
+       "fret": 0,
+       "midi": 55
+      },
+      {
+       "str": 4,
+       "fret": 0,
+       "midi": 50
+      },
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      },
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      },
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      },
+      {
+       "str": 4,
+       "fret": 2,
+       "midi": 52
+      },
+      {
+       "str": 5,
+       "fret": 2,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      },
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      },
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      },
+      {
+       "str": 4,
+       "fret": 2,
+       "midi": 52
+      },
+      {
+       "str": 5,
+       "fret": 2,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      },
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      },
+      {
+       "str": 3,
+       "fret": 0,
+       "midi": 55
+      },
+      {
+       "str": 4,
+       "fret": 0,
+       "midi": 50
+      },
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      },
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      },
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      },
+      {
+       "str": 4,
+       "fret": 2,
+       "midi": 52
+      },
+      {
+       "str": 5,
+       "fret": 2,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      },
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      },
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      },
+      {
+       "str": 4,
+       "fret": 2,
+       "midi": 52
+      },
+      {
+       "str": 5,
+       "fret": 2,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      },
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      },
+      {
+       "str": 3,
+       "fret": 0,
+       "midi": 55
+      },
+      {
+       "str": 4,
+       "fret": 0,
+       "midi": 50
+      },
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      },
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      },
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      },
+      {
+       "str": 4,
+       "fret": 2,
+       "midi": 52
+      },
+      {
+       "str": 5,
+       "fret": 2,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      },
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      },
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      },
+      {
+       "str": 4,
+       "fret": 2,
+       "midi": 52
+      },
+      {
+       "str": 5,
+       "fret": 2,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 2,
+       "midi": 64
+      },
+      {
+       "str": 2,
+       "fret": 1,
+       "midi": 60
+      },
+      {
+       "str": 3,
+       "fret": 2,
+       "midi": 57
+      },
+      {
+       "str": 4,
+       "fret": 2,
+       "midi": 52
+      },
+      {
+       "str": 5,
+       "fret": 2,
+       "midi": 69
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      },
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      },
+      {
+       "str": 3,
+       "fret": 0,
+       "midi": 55
+      },
+      {
+       "str": 4,
+       "fret": 0,
+       "midi": 50
+      },
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      },
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      },
+      {
+       "str": 3,
+       "fret": 0,
+       "midi": 55
+      },
+      {
+       "str": 4,
+       "fret": 0,
+       "midi": 50
+      },
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "notes": [
+      {
+       "str": 1,
+       "fret": 0,
+       "midi": 62
+      },
+      {
+       "str": 2,
+       "fret": 0,
+       "midi": 59
+      },
+      {
+       "str": 3,
+       "fret": 0,
+       "midi": 55
+      },
+      {
+       "str": 4,
+       "fret": 0,
+       "midi": 50
+      },
+      {
+       "str": 5,
+       "fret": 0,
+       "midi": 67
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
